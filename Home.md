@@ -227,7 +227,7 @@ directory. Often, helpful server errors can be found in the responses in the
 log.
 
 More information about http logging is in the `GTMHTTPFetcher` documentation
-[here](http://code.google.com/p/gtm-http-fetcher/wiki/GTMHTTPFetcherIntroduction#HTTP_Logging).
+[here](https://github.com/google/gtm-http-fetcher/wiki#http-logging).
 
 ##### Signature Base String #####
 
