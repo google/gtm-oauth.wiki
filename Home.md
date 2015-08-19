@@ -249,9 +249,9 @@ documentation.
 
 The library's classes are designed in three layers.
 
-| Window/View Controller | user interface & application API |
-| Sign-In | networking (OAuth dance) |
-| Authentication | data handling, request signing, and keychain |
+> *Window/View Controller* ::  user interface & application API<br>
+> *Sign-In* :: networking (OAuth dance)<br>
+> *Authentication* :: data handling, request signing, and keychain
 
 Classes are written to be independent of the layers above them.
 
