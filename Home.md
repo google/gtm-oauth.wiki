@@ -267,7 +267,7 @@ authentication from the keychain.
 ## Questions and Comments ##
 
 You can learn more about the OAuth protocol for desktop and mobile applications
-at [Google's documentation](http://code.google.com/apis/accounts/docs/OAuthForInstalledApps.html).
+at [Google's documentation](https://developers.google.com/identity/protocols/OAuthForInstalledApps).
 
 Additional documentation for the controllers is available in the header files.
 
