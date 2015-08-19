@@ -149,7 +149,7 @@ controller will invoke your finishedSelector’s method:
 }
 ```
 
-If `[error code]` is kGTMOAuthErrorWindowClosed (-1000), then the user closed
+If `[error code]` is `kGTMOAuthErrorWindowClosed` (-1000), then the user closed
 the sign-in view before completing authorization. Otherwise, any error reflects
 the server response in validating the user's access.
 
@@ -226,7 +226,7 @@ The log will be written to a folder on the desktop or in the device data
 directory. Often, helpful server errors can be found in the responses in the
 log.
 
-More information about http logging is in the GTMHTTPFetcher documentation
+More information about http logging is in the `GTMHTTPFetcher` documentation
 [here](http://code.google.com/p/gtm-http-fetcher/wiki/GTMHTTPFetcherIntroduction#HTTP_Logging).
 
 ##### Signature Base String #####
